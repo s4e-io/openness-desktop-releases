@@ -1,0 +1,51 @@
+Package: openness-desktop
+Architecture: amd64
+Version: 1.0.0~beta.5
+Priority: optional
+Section: admin
+Maintainer: S4E <info@s4e.io>
+Installed-Size: 69757
+Depends: ca-certificates
+Filename: pool/main/o/openness-desktop/openness-desktop_1.0.0.beta.5_amd64.deb
+Size: 33136912
+MD5sum: db2b1e6d1a230f008158c76e3dc82e42
+SHA1: 22d9ed22986b45b98f5b4b93b540272ef6c80add
+SHA256: 1f8f4bf6c0532d14ea35b48123a987380089f50ef2d317441bcdaf24988b4182
+SHA512: fe4192eb1fbb3ceb6e1d769ab44940cd3a450e4da5cc5f0b1053161edd540256ef5c2899000e66b2dc31cb026d89b6a32873f76971f721292817aed85d7858c1
+Homepage: https://s4e.io/labs/openness
+Description: Openness Desktop: credentialed patch audit for your own servers, with a local web UI.
+
+Package: openness-desktop
+Architecture: amd64
+Version: 1.0.0~beta.6
+Priority: optional
+Section: admin
+Maintainer: S4E <info@s4e.io>
+Installed-Size: 69777
+Depends: ca-certificates
+Filename: pool/main/o/openness-desktop/openness-desktop_1.0.0.beta.6_amd64.deb
+Size: 33145012
+MD5sum: 78df4fd3305e843b040a3d0266eba7f9
+SHA1: ddaada46edad1ea9e292803ceb214ac144cf49bc
+SHA256: 084850911096254d1540eb8b90e94348db42ea269923fd243dc850d63e046630
+SHA512: 30e279428ad7dd6428d2cda5dc106b7c4e82280802763029b65a99ddb7b989449fc8791821f622172c704cb8ca6c67aafd6cc2c09e2fb4cb3e4e1fa976b61ede
+Homepage: https://s4e.io/labs/openness
+Description: Openness Desktop: credentialed patch audit for your own servers, with a local web UI.
+
+Package: openness-desktop
+Architecture: amd64
+Version: 1.0.0~beta.7
+Priority: optional
+Section: admin
+Maintainer: S4E <info@s4e.io>
+Installed-Size: 69850
+Depends: ca-certificates
+Filename: pool/main/o/openness-desktop/openness-desktop_1.0.0.beta.7_amd64.deb
+Size: 33175010
+MD5sum: 916a55a73da9319a4308177decfeb7b9
+SHA1: 353b833fdf82fd410afbbc26c3c7c71b6cdf536c
+SHA256: 1ce67989a8a89ca6bf1e3671c7e59fd83349411941326460806b045d862af3d9
+SHA512: 975342db43ab6909f52a6f5dab34b9e9c2836c60119f08d790d3e25eca22bcf90f0b3cdb49acd35ef2228eb0f5f7114ec710581879a819bd29da1fe7caff9d93
+Homepage: https://s4e.io/labs/openness
+Description: Openness Desktop: credentialed patch audit for your own servers, with a local web UI.
+
