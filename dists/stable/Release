@@ -1,0 +1,36 @@
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Thu, 10 Dec 2026 12:06:51 +0000
+Description: Openness Vulnerability Scanner
+Label: Openness
+Origin: Openness
+Suite: stable
+MD5Sum:
+ b9ad5305321e759b8170fe86bb003cd7             2132 main/binary-amd64/Packages
+ f47dd9773db83f45a6d337ea1760fb87              873 main/binary-amd64/Packages.gz
+ fd78d0bcef7179c1f5a6923bf16724da               85 main/binary-amd64/Release
+ e6506760fdc415702e7393c3328e17de             2132 main/binary-arm64/Packages
+ 93f855fc7c3b35c141d4dd2dcecc6fd4              876 main/binary-arm64/Packages.gz
+ 056c3fd0ed283ecdc7f7f5337f79d70f               85 main/binary-arm64/Release
+SHA1:
+ 48c8435e0ad18bcff2754fdb8fd49192de22911f             2132 main/binary-amd64/Packages
+ 18890109e6f9c1c62c99d82f1b9dae4b3cdaa2e8              873 main/binary-amd64/Packages.gz
+ 682bc27ff1ffa5c141a2925f8c199e9f3f62aaab               85 main/binary-amd64/Release
+ baf43d36aee78b77996e8ba30dc0389dd1040917             2132 main/binary-arm64/Packages
+ f9b0b45f78df3c46de64315b6797a99c41b9825b              876 main/binary-arm64/Packages.gz
+ 2f22ba6bd5344bd0cb87defbcecf1d9a0a6927f5               85 main/binary-arm64/Release
+SHA256:
+ d63426d52407becae654a25627fc2f60fab8e4ed1af727d0cb97c6728a4a0ae3             2132 main/binary-amd64/Packages
+ 7232d585f9261cd8aca6ccff353547a7b4f6a3c6af226f23c0cc3efaad12bd8e              873 main/binary-amd64/Packages.gz
+ a58e11227384d9f2ed32313c980b910a7f917fd26d2535726c47641007ec7f6a               85 main/binary-amd64/Release
+ a07b90db2a2c746c360d811f7b9a2913bfdb7d9ffd3bed3945aac3dbd4220cef             2132 main/binary-arm64/Packages
+ 7578b5daa62bfa2738ad4a831519d383dcc574ea636f679ffb6fff44ebc55c1c              876 main/binary-arm64/Packages.gz
+ 2e89287d5c62d8540ba33e7909273f7bc43a513d89d1c6d05ee9e4ed5615b24a               85 main/binary-arm64/Release
+SHA512:
+ e0d3258fdb8dfe392000debbc667ba80679429bef2d4cd20913076f6b735c191a29533f64ca39fcd24c2fe292b5f424c4c6e52288000a39f183e3ff49e31d548             2132 main/binary-amd64/Packages
+ ac2caf74440422ddd7c5d7eeb99d30982df1347b3769600eb4939eac393541ea5397bcf2ea187eaac8df634f013eb95e4f1fe101eba8da01d1f2127cc39c019a              873 main/binary-amd64/Packages.gz
+ 158f5ce8b03ffd7ae1490b3f32ffa4e8880eb5137645ccc2684d0244f8794aa76580e42d559c0704fb15717ac40f77b3e39ddbed964944e19d1dbc6729cf395c               85 main/binary-amd64/Release
+ 18332010bf2a21ad480ae0fd17ed4b92ea41607fad6e1e3c1d7edd8e26ecbccbefdb43ded8f499868692fdfb265c8143140dbebebe046f699ba01aae4b0e63c9             2132 main/binary-arm64/Packages
+ 6e8447e9508b3f7fdab57926e021cdd46a22da84140803808b8ab6bf641c111d914cde02ec5e02370f74a48f17a0f9f26298ca89d640de3f585c5bb1eb1b3e55              876 main/binary-arm64/Packages.gz
+ 2b2bbee82a7c6756c40e0c28b4b742ca467816d97776a1ce5100acc132515b60296b4dcc5cf4a34051cacf6d345ab4dc03cff1a4e6822e58beb5155963841aba               85 main/binary-arm64/Release
