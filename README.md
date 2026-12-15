@@ -6,8 +6,8 @@ by the release workflow of the openness-desktop repository, which is private.
 
 | File | Platform |
 |---|---|
-| `OpenNess-Desktop-<version>.pkg` | macOS (Apple silicon and Intel), signed with Developer ID and notarized |
-| `OpenNess-Desktop-<version>-setup.exe` | Windows 10, 11 and Server 2019+ (amd64), signed |
+| `Openness-Desktop-<version>.pkg` | macOS (Apple silicon and Intel), signed with Developer ID and notarized |
+| `Openness-Desktop-<version>-setup.exe` | Windows 10, 11 and Server 2019+ (amd64), signed |
 | `openness-desktop_<version>_<arch>.deb` | Debian and Ubuntu, amd64 and arm64 |
 | `manifest.json` | The update manifest: `{payload, sig}`, Ed25519 signed |
 | `SHA256SUMS` | Checksums of every file in the release |
