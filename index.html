@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Openness APT repository</title>
+<meta name="viewport" content="width=device-width, initial-scale=1"></head>
+<body style="font-family: system-ui, sans-serif; max-width: 46rem; margin: 2rem auto; padding: 0 1rem">
+<h1>Openness APT repository</h1>
+<p>Openness Desktop for Debian and Ubuntu, amd64 and arm64. Guide:
+<a href="https://getopenness.com/openness/documentation/desktop/install-linux#apt">the Linux install guide</a>.</p>
+<pre>sudo install -d -m 0755 /etc/apt/keyrings
+curl -fsSL https://apt.getopenness.com/openness-archive-keyring.gpg | sudo tee /etc/apt/keyrings/openness-archive-keyring.gpg &gt;/dev/null
+echo "deb [signed-by=/etc/apt/keyrings/openness-archive-keyring.gpg] https://apt.getopenness.com stable main" | sudo tee /etc/apt/sources.list.d/openness.list
+sudo apt update
+sudo apt install openness-desktop</pre>
+<p>Signing key fingerprint: <code>CC87457EEB5C775B7DAE915DCD4FBBB0642B8E30</code></p>
+</body>
+</html>
